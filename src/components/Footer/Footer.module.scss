@@ -1,0 +1,200 @@
+// Footer Styles
+.footer {
+  background: linear-gradient(135deg, #334155 0%, #1e293b 100%);
+  color: #f8fafc;
+  padding: 60px 0 20px;
+}
+
+
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  // Main Footer Content
+  .footerContent {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 48px;
+    margin-bottom: 40px;
+    
+    @media (max-width: 1024px) {
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+      gap: 32px;
+      text-align: center;
+    }
+  }
+
+  // Company Section
+  .companySection {
+    max-width: 400px;
+    
+    @media (max-width: 768px) {
+      max-width: none;
+    }
+  }
+
+  .logoWrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    
+    @media (max-width: 768px) {
+      justify-content: center;
+    }
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    object-fit: contain;
+  }
+
+  .logoText {
+    font-size: 20px;
+    font-weight: 700;
+    color: #f8fafc;
+    letter-spacing: -0.025em;
+  }
+
+  .companyDescription {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 20px 0;
+  }
+
+  .socialLinks {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    
+    @media (max-width: 768px) {
+      justify-content: center;
+    }
+  }
+
+  .socialLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    
+    svg {
+      width: 18px;
+      height: 18px;
+      transition: all 0.2s ease;
+    }
+    
+    &:hover {
+      background: rgba(94, 135, 235, 0.15);
+      color: #ffffff;
+      transform: translateY(-1px);
+      
+      svg {
+        transform: scale(1.05);
+      }
+    }
+  }
+
+  // Links Sections
+  .linksSection {
+    .sectionTitle {
+      font-size: 16px;
+      font-weight: 600;
+      color: #f8fafc;
+      margin-bottom: 16px;
+      letter-spacing: -0.025em;
+    }
+    
+    .linksList {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      
+      li {
+        margin-bottom: 8px;
+        
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+    
+    .footerLink {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s ease;
+      
+      &:hover {
+        color: #93c5fd;
+      }
+    }
+  }
+
+  // Contact Section
+  .contactSection {
+    .sectionTitle {
+      font-size: 16px;
+      font-weight: 600;
+      color: #f8fafc;
+      margin-bottom: 16px;
+      letter-spacing: -0.025em;
+    }
+    
+    .contactInfo {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    
+    .contactItem {
+      display: flex;
+      align-items: center;
+      color: #cbd5e1;
+      font-size: 14px;
+      
+      span {
+        font-weight: 400;
+        line-height: 1.5;
+      }
+    }
+    
+    .contactIcon {
+      width: 16px;
+      height: 16px;
+      margin-right: 10px;
+      flex-shrink: 0;
+      stroke: #94a3b8;
+      transition: all 0.2s ease;
+    }
+  }
+
+  // Copyright
+  .copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  .copyrightText {
+    color: #94a3b8;
+    font-size: 14px;
+    margin: 0;
+  }
